@@ -5,6 +5,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { MotionProvider } from "@/components/MotionPrimitives";
 import { churchConfig } from "@/config/church";
+import { Analytics } from "@vercel/analytics/next";
 
 const fraunces = Fraunces({
   subsets: ["latin"],
@@ -111,6 +112,7 @@ export default function RootLayout({
           <main className="flex-1 overflow-x-clip">{children}</main>
           <Footer />
         </MotionProvider>
+        <Analytics />
       </body>
     </html>
   );
