@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: var(--font-fraunces), Georgia, Cambria, "Times New Roman", Times, serif;
+
+  /* Signature Acceleration Church Orange (sampled from public/logo-nav.png #E77800) */
+  --color-brand-50: #fff8eb;
+  --color-brand-100: #ffecc6;
+  --color-brand-200: #ffd688;
+  --color-brand-300: #ffba4a;
+  --color-brand-400: #f59414;
+  --color-brand-500: #e77800;
+  --color-brand-600: #cc6400;
+  --color-brand-700: #a64d02;
+  --color-brand-800: #873d08;
+  --color-brand-900: #70330c;
+  --color-brand-950: #401803;
+
+  /* Deep Charcoal Contrast Surfaces */
+  --color-charcoal-950: #1a1816;
+  --color-charcoal-900: #221f1d;
+  --color-charcoal-800: #312d2a;
+  --color-charcoal-700: #45403c;
+
+  /* Warm Off-White & Stone Neutrals */
+  --color-warm-50: #faf9f6;
+  --color-warm-100: #f3f1ec;
+  --color-warm-200: #e5e1d8;
+  --color-warm-300: #d3cdc1;
+  --color-warm-500: #756e68;
+  --color-warm-600: #57524d;
+  --color-warm-700: #3f3b37;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.25rem;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: var(--color-charcoal-950);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
